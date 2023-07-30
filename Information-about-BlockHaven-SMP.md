@@ -55,7 +55,7 @@ Every day things like mining, brewing potions, and more are based off of a level
 > Opens the Skills Menu, Click on your player head to view your Stats
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/51b6461b-e8bf-479a-889e-a986b6936376)
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/075b3ea0-e670-40e2-940d-7e9335e44244)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/94373511-460e-4230-8468-cbe8c6e41b50)
 
 
 - /skills top
