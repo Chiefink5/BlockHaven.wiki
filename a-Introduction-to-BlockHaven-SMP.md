@@ -12,7 +12,30 @@ We are a very relaxed and chill Network that is focused around SMP. There are pl
 
 Learn about what we have to offer and how to use them!
 
-## Every day use
+## Voting
+Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
+# Commands for Voting
+> /vote
+> /voteshop
+> /votetop
+
+## Tiers
+
+## t
+
+## t
+
+## t
+
+## t
+
+## t
+
+## Ranks
+
+## t
+
+## Every Day Use
 
 ### Random Teleport
 Getting started and finding a place to settle in is as easy as running the simple command, /rtp. As an alternative, you can run the command /srtp to open a custom menu with options to select from the following options:
