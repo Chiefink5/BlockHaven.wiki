@@ -32,7 +32,21 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c4da65f2-1747-4ee8-a489-c26b4df80c5e)
 
-## Tiers
+## Tiers *(Rankup)*
+Gain more perks and cool features by completing tasks that get a litle harder and more tedious as you progress. Things like being online and active for a certain time, or voting a specified amount of times are just some of the requirements for you to be able to rank up. All the requirements for your next tier are able to be seen ingame by either a custom menu, or in chat. The chat description of your rankup requirements is a more indepth informational message, showing you how much of each requirement you have completed. The Custom Menu just tells you what is needed, but also allows you to see the percentage until the next rank, and you can rankup through that menu by clicking on the next tier up.
+### Commands for Rankups
+> /ru
+
+- Opens the Custom Rankup Menu
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/ec42c1d1-52b0-4ebb-abe2-61693c0eec3f)
+
+> /rankinfo
+
+- View the in-depth description of all the requirements for the next Tier up
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/e1c5281d-0f4b-41cd-84cf-0e1f7bacc058)
+
 
 ## t
 
