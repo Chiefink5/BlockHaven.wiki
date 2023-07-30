@@ -63,16 +63,142 @@ Every day things like mining, brewing potions, and more are based off of a level
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/4e79c739-5b74-4c28-963c-b9713726e32f)
 
-## - t
+## - Jobs
 
-## - t
+## - Custom Enchants
 
-## - t
+## - Resource World
 
-## - t
+## - Player Vaults
 
-## - Ranks
+## - Claiming Land
 
+###    - Commands for Claiming
+ - /lands
+> Description: Open the menu.
+
+ - /lands help [page]
+> Description: Display command usages of Lands.
+
+ - /lands claim
+> Description: Claim chunks.
+
+ - /lands claim auto
+> Description: Claim chunks while walking.
+
+ - /lands create
+> Description: Create a land.
+
+ - /lands merge <land>
+> Description: Merge a land (parameter) into your other land.
+
+ - /lands accept <land>
+> Description: Accept invites.
+
+ - /lands chat [land] <message>
+> Description: Chat with land.
+
+ - /lands delete
+> Description: Delete your land.
+
+ - /lands deny
+> Description: Deny invite.
+
+ - /lands deposit [land] <amount>
+> Description: Deposit money to land bank.
+
+ - /lands edit <land>
+> Description: Enter edit mode for a land.
+> Actions like /lands claim will be executed for this land.
+
+ - /lands info [land]
+> Description: Show information about a land.
+
+ - /lands invites
+> Description: Open received invites GUI.
+
+ - /lands leave <land>
+> Description: Leave a land.
+
+ - /lands map
+> Description: Show lands map.
+
+ - /lands menu
+> Description: Open Lands GUI.
+> Append "here" to the command to open the GUI for the chunk you're standing in.
+
+ - /lands menu here
+> Description: Open Lands GUI for the chunk you're standing in.
+
+ - /lands rename [land] <new name>
+> Description: Rename land.
+
+ - /lands selection
+> Description: Select a region for actions like /lands claim.
+> Use /lands selection expand to expand the selection to all y levels.
+> Possible actions:
+>  - /lands claim
+>  - /lands unclaim
+>  - /lands trust
+>  - /lands untrust
+
+ - /lands setrole <player> <area,*> <role>
+> Description: Set a role of a player.
+> The area parameter defines a sub area of the land.
+
+ - /lands setspawn
+> Description: Set spawn for land.
+
+ - /lands spawn [land]
+> Description: Teleport to land spawn.
+
+ - /lands teleport <x> <z>
+> Description: Teleport to a claimed land chunk.
+
+ - /lands top
+> Description: Show top ten lands.
+
+ - /lands trust <player> [area,*]
+> Description: Trust a player.
+
+ - /lands unclaim
+> Description: Unclaim a chunk.
+
+ - /lands unclaim auto
+> Description: Unclaim chunks while walking.
+
+ - /lands unclaimall
+> Description: Unclaim all chunks for the land.
+
+ - /lands untrust <player> [area,*]
+> Description: Untrust player.
+
+ - /lands view
+> Description: Visualise land borders.
+
+ - /lands unstuck
+> Description: Teleport to the nearest unclaimed chunk. This allows you to teleport out of claims, if you're stuck inside.
+
+ - /lands wild
+> Description: Teleport to a random location.
+
+ - /lands wild [world] [player]
+> Description: Execute /wild for other players.
+
+ - /lands withdraw [land] <amount>
+> Description: Withdraw money from land bank.
+
+ - /lands taxes
+> Description: View upcoming tax payments.
+
+ - /lands rent
+> Description: Manage rentals.
+
+ - /lands relations
+> Description: Manage relations.
+
+ - /lands confirmtp
+> Description: Confirm unsafe destination.
 ## - t
 
 ## - Every Day Use
