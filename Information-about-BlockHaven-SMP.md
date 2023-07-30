@@ -14,7 +14,7 @@ Learn about what we have to offer and how to use them!
 
 ## - Voting
 Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
-### Commands for Voting
+###   - Commands for Voting
 - /vote 
 > Opens up the Vote Menu
 
@@ -34,7 +34,7 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 
 ## - Tiers *(Rankup)*
 Gain more perks and cool features by completing tasks that get a litle harder and more tedious as you progress. Things like being online and active for a certain time, or voting a specified amount of times are just some of the requirements for you to be able to rank up. All the requirements for your next tier are able to be seen ingame by either a custom menu, or in chat. The chat description of your rankup requirements is a more indepth informational message, showing you how much of each requirement you have completed. The Custom Menu just tells you what is needed, but also allows you to see the percentage until the next rank, and you can rankup through that menu by clicking on the next tier up.
-### Commands for Rankups
+###   - Commands for Rankups
 - /ru
 
 > Opens the Custom Rankup Menu
@@ -50,7 +50,7 @@ Gain more perks and cool features by completing tasks that get a litle harder an
 
 ## Skills Leveling System
 Every day things like mining, brewing potions, and more are based off of a level. The higher level you are in a skill will award you with extra items and boosts while performing the skill. Miners might see an extra block dropped every now and then, fishers might see some kind of special item left floating in the water, and so on. For now, theres a max level of 50 for each skill, but it is a lot harder to reach than it seems! With each level gained, the next level becomes even harder to get to, but the skill also becomes more rewarding!
-### Commands for Skills
+###    - Commands for Skills
 - /skills
 > Opens the Skills Menu, Click on your player head to view your Stats
 
