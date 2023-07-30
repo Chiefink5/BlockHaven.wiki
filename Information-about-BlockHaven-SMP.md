@@ -51,7 +51,17 @@ Gain more perks and cool features by completing tasks that get a litle harder an
 ## Skills Leveling System
 Every day things like mining, brewing potions, and more are based off of a level. The higher level you are in a skill will award you with extra items and boosts while performing the skill. Miners might see an extra block dropped every now and then, fishers might see some kind of special item left floating in the water, and so on. For now, theres a max level of 50 for each skill, but it is a lot harder to reach than it seems! With each level gained, the next level becomes even harder to get to, but the skill also becomes more rewarding!
 ### Commands for Skills
+- /skills
+> Opens the Skills Menu, Click on your player head to view your Stats
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/51b6461b-e8bf-479a-889e-a986b6936376)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/075b3ea0-e670-40e2-940d-7e9335e44244)
+
+
+- /skills top
+> List the players with the highest skill levels
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/4e79c739-5b74-4c28-963c-b9713726e32f)
 
 ## t
 
