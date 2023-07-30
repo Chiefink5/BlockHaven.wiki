@@ -17,12 +17,17 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 ### Commands for Voting
 > /vote 
 - Opens up the Vote Menu
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/f51cd108-5565-4a6e-8e3b-778b2327c14f)
+
 
 > /voteshop 
 - Opens the Vote Shop where you can buy Crate Keys
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/2f82c182-2b29-4b5c-b3fb-f94b17a37179)
+
 
 > /votetop 
 - List the players who have voted the most
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c4da65f2-1747-4ee8-a489-c26b4df80c5e)
 
 ## Tiers
 
