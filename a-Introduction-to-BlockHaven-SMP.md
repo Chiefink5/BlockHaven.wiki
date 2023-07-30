@@ -14,7 +14,7 @@ Learn about what we have to offer and how to use them!
 
 ## Voting
 Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
-# Commands for Voting
+### Commands for Voting
 > /vote
 > /voteshop
 > /votetop
