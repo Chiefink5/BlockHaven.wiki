@@ -12,7 +12,7 @@ We are a very relaxed and chill Network that is focused around SMP. There are pl
 
 Learn about what we have to offer and how to use them!
 
-## Voting
+## - Voting
 Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
 ### Commands for Voting
 - /vote 
@@ -32,7 +32,7 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c4da65f2-1747-4ee8-a489-c26b4df80c5e)
 
-## Tiers *(Rankup)*
+## - Tiers *(Rankup)*
 Gain more perks and cool features by completing tasks that get a litle harder and more tedious as you progress. Things like being online and active for a certain time, or voting a specified amount of times are just some of the requirements for you to be able to rank up. All the requirements for your next tier are able to be seen ingame by either a custom menu, or in chat. The chat description of your rankup requirements is a more indepth informational message, showing you how much of each requirement you have completed. The Custom Menu just tells you what is needed, but also allows you to see the percentage until the next rank, and you can rankup through that menu by clicking on the next tier up.
 ### Commands for Rankups
 - /ru
@@ -63,19 +63,19 @@ Every day things like mining, brewing potions, and more are based off of a level
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/4e79c739-5b74-4c28-963c-b9713726e32f)
 
-## t
+## - t
 
-## t
+## - t
 
-## t
+## - t
 
-## t
+## - t
 
-## Ranks
+## - Ranks
 
-## t
+## - t
 
-## Every Day Use
+## - Every Day Use
 
 ### Random Teleport
 Getting started and finding a place to settle in is as easy as running the simple command, /rtp. As an alternative, you can run the command /srtp to open a custom menu with options to select from the following options:
