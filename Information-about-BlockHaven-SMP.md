@@ -15,40 +15,43 @@ Learn about what we have to offer and how to use them!
 ## Voting
 Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
 ### Commands for Voting
-> /vote 
-- Opens up the Vote Menu
+- /vote 
+> Opens up the Vote Menu
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c1405a94-7a0b-45fe-91a1-dc9b571a9259)
 
 
-> /voteshop 
-- Opens the Vote Shop where you can buy Crate Keys
+- /voteshop 
+> Opens the Vote Shop where you can buy Crate Keys
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/0b614d7e-1a6c-4ab8-8789-86be25a28423)
 
 
-> /votetop 
-- List the players who have voted the most
+- /votetop 
+> List the players who have voted the most
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c4da65f2-1747-4ee8-a489-c26b4df80c5e)
 
 ## Tiers *(Rankup)*
 Gain more perks and cool features by completing tasks that get a litle harder and more tedious as you progress. Things like being online and active for a certain time, or voting a specified amount of times are just some of the requirements for you to be able to rank up. All the requirements for your next tier are able to be seen ingame by either a custom menu, or in chat. The chat description of your rankup requirements is a more indepth informational message, showing you how much of each requirement you have completed. The Custom Menu just tells you what is needed, but also allows you to see the percentage until the next rank, and you can rankup through that menu by clicking on the next tier up.
 ### Commands for Rankups
-> /ru
+- /ru
 
-- Opens the Custom Rankup Menu
+> Opens the Custom Rankup Menu
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/ec42c1d1-52b0-4ebb-abe2-61693c0eec3f)
 
-> /rankinfo
+- /rankinfo
 
-- View the in-depth description of all the requirements for the next Tier up
+> View the in-depth description of all the requirements for the next Tier up
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/e1c5281d-0f4b-41cd-84cf-0e1f7bacc058)
 
 
-## t
+## Skills Leveling System
+Every day things like mining, brewing potions, and more are based off of a level. The higher level you are in a skill will award you with extra items and boosts while performing the skill. Miners might see an extra block dropped every now and then, fishers might see some kind of special item left floating in the water, and so on. For now, theres a max level of 50 for each skill, but it is a lot harder to reach than it seems! With each level gained, the next level becomes even harder to get to, but the skill also becomes more rewarding!
+### Commands for Skills
+
 
 ## t
 
