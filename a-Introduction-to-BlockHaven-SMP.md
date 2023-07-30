@@ -18,13 +18,13 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 > /vote 
 - Opens up the Vote Menu
 
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/f51cd108-5565-4a6e-8e3b-778b2327c14f)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c1405a94-7a0b-45fe-91a1-dc9b571a9259)
 
 
 > /voteshop 
 - Opens the Vote Shop where you can buy Crate Keys
 
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/2f82c182-2b29-4b5c-b3fb-f94b17a37179)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/0b614d7e-1a6c-4ab8-8789-86be25a28423)
 
 
 > /votetop 
