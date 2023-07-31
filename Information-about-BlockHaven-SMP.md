@@ -75,130 +75,129 @@ Every day things like mining, brewing potions, and more are based off of a level
 
 ###    - Commands for Claiming
  - /lands
-> Description: Open the menu.
+> Open the menu
 
  - /lands help [page]
-> Description: Display command usages of Lands.
+> Display command usages of Lands
 
  - /lands claim
-> Description: Claim chunks.
+> Claim chunks
 
  - /lands claim auto
-> Description: Claim chunks while walking.
+> Claim chunks while walking
 
  - /lands create
-> Description: Create a land.
+> Create a land
 
  - /lands merge <land>
-> Description: Merge a land (parameter) into your other land.
+> Merge a land (parameter) into your other land
 
  - /lands accept <land>
-> Description: Accept invites.
+> Accept invites
 
  - /lands chat [land] <message>
-> Description: Chat with land.
+> Chat with land
 
  - /lands delete
-> Description: Delete your land.
+> Delete your land
 
  - /lands deny
-> Description: Deny invite.
+> Deny invite
 
  - /lands deposit [land] <amount>
-> Description: Deposit money to land bank.
+> Deposit money to land bank
 
  - /lands edit <land>
-> Description: Enter edit mode for a land.
-> Actions like /lands claim will be executed for this land.
+> Enter edit mode for a land
+> *Actions like `/lands claim` will be executed for this land*
 
  - /lands info [land]
-> Description: Show information about a land.
+> Show information about a land
 
  - /lands invites
-> Description: Open received invites GUI.
+> Open received invites GUI
 
  - /lands leave <land>
-> Description: Leave a land.
+> Leave a land
 
  - /lands map
-> Description: Show lands map.
+> Show lands map
 
  - /lands menu
-> Description: Open Lands GUI.
-> Append "here" to the command to open the GUI for the chunk you're standing in.
+> Open Lands GUI
 
  - /lands menu here
-> Description: Open Lands GUI for the chunk you're standing in.
+> Open Lands GUI for the chunk you're standing in
 
  - /lands rename [land] <new name>
-> Description: Rename land.
+> Rename land
 
  - /lands selection
-> Description: Select a region for actions like /lands claim.
-> Use /lands selection expand to expand the selection to all y levels.
-> Possible actions:
->  - /lands claim
->  - /lands unclaim
->  - /lands trust
->  - /lands untrust
+> Select a region for actions like /lands claim.
+> *Use /lands selection expand to expand the selection to all y levels.*
+>   Possible actions:
+>    - /lands claim
+>    - /lands unclaim
+>    - /lands trust
+>    - /lands untrust
 
  - /lands setrole <player> <area,*> <role>
-> Description: Set a role of a player.
-> The area parameter defines a sub area of the land.
+> Set a role of a player
+> *The area parameter defines a sub area of the land.*
 
  - /lands setspawn
-> Description: Set spawn for land.
+> Set spawn for land
 
  - /lands spawn [land]
-> Description: Teleport to land spawn.
+> Teleport to land spawn
 
  - /lands teleport <x> <z>
-> Description: Teleport to a claimed land chunk.
+> Teleport to a claimed land chunk
 
  - /lands top
-> Description: Show top ten lands.
+> Show top ten lands
 
  - /lands trust <player> [area,*]
-> Description: Trust a player.
+> Trust a player
 
  - /lands unclaim
-> Description: Unclaim a chunk.
+> Unclaim a chunk
 
  - /lands unclaim auto
-> Description: Unclaim chunks while walking.
+> Unclaim chunks while walking
 
  - /lands unclaimall
-> Description: Unclaim all chunks for the land.
+> Unclaim all chunks for the land
 
  - /lands untrust <player> [area,*]
-> Description: Untrust player.
+> Untrust player
 
  - /lands view
-> Description: Visualise land borders.
+> Visualise land borders
 
  - /lands unstuck
-> Description: Teleport to the nearest unclaimed chunk. This allows you to teleport out of claims, if you're stuck inside.
+> Teleport to the nearest unclaimed chunk. This allows you to teleport out of claims, if you're stuck inside
 
  - /lands wild
-> Description: Teleport to a random location.
+> Teleport to a random location
 
  - /lands wild [world] [player]
-> Description: Execute /wild for other players.
+> Execute /wild for other players
 
  - /lands withdraw [land] <amount>
-> Description: Withdraw money from land bank.
+> Withdraw money from land bank
 
  - /lands taxes
-> Description: View upcoming tax payments.
+> View upcoming tax payments
 
  - /lands rent
-> Description: Manage rentals.
+> Manage rentals
 
  - /lands relations
-> Description: Manage relations.
+> Manage relations
 
  - /lands confirmtp
-> Description: Confirm unsafe destination.
+> Confirm unsafe destination
 ## - t
 
 ## - Every Day Use
