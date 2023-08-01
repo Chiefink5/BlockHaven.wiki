@@ -65,12 +65,6 @@ Every day things like mining, brewing potions, and more are based off of a level
 
 ## - Jobs
 
-## - Custom Enchants
-
-## - Resource World
-
-## - Player Vaults
-
 ## - Claiming Land
 
 ###    - Commands for Claiming
@@ -198,9 +192,34 @@ Every day things like mining, brewing potions, and more are based off of a level
 
  - /lands confirmtp
 > Confirm unsafe destination
-## - t
 
-## - Every Day Use
+## - Custom Enchants
+
+## - Spawners
+
+## - Resource World
+
+## - Player Vaults
+
+## - HavenNets
+
+## - HavenReplanter
+
+## - Shop
+
+## - Auction House
+
+## - Head Database
+
+## - Haven Cosmetics
+
+## - Haven Mail
+
+## - Jail
+
+## - 
+
+## - Misc. Commands
 
 ### Random Teleport
 Getting started and finding a place to settle in is as easy as running the simple command, /rtp. As an alternative, you can run the command /srtp to open a custom menu with options to select from the following options:
@@ -209,3 +228,5 @@ Getting started and finding a place to settle in is as easy as running the simpl
 - Resource World
 - Nether World
 - Biome Selector (VIP and Tier 4 only)
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/063f8c7f-50f5-402e-92e0-c3b55d45f984)
