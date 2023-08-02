@@ -66,6 +66,19 @@ Every day things like mining, brewing potions, and more are based off of a level
 ## - Jobs
 
 ## - Claiming Land
+Keeping your land safe is one of the essential actions to take in order to keep your land safe from those pesky griefers. Claiming land allows you to edit a bunch of aspects (flags) of your claim, such as if grass can grow, if fire will spread, if mobs can spawn, and so much more. By default, each land is assigned 5 roles, Master (you), Chancellor, Saint, Ally, Untrusted (non members)- these roles can be edited and more can even be added!
+  - Areas
+Lands can be broken up into specific areas with different roles and flags. Doing so allows you to have one area where certian roles cant pick up items, another area where they can pick items up, and another area that they cant even get into! Areas are essential if you're wanting to create areas to sell or rent to other players, but still own the main land that area is on. 
+  - Taxes
+Players that are trusted can be taxed for being apart of your land. Each role can be edited on how much they pay, but cannot excede $5,000. If you are apart of a land and cant pay your taxes, you will automatically be untrusted from their land, and will need another invitation to join is again.
+  - Upkeep
+Every other day, you will pay a certain amount of money to the Server to keep your land claimed. Depending on the amount of chunks in your land, will determine how much you will pay. So if you have 100 chunks, you will pay $10 per chunk, so you'll ideally be paying $1,000 every other day for your land.
+  - Bank
+Depositing money into your Lands Bank will allow you to rest assured that your land will be paid for and upkept without any questions. Keeping money inside the bank will also keep those reminders of needing money for your upkeep from showing up in chat.
+  - Renting/Selling
+Setting an area of your land for sale requires an area to be created. Once you have your area you would like to sell, just put a sign inside it with the following format:
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/090a32e7-1829-4fbc-ab59-aeb6acd7c75c) | 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/a1de2344-1442-4479-bb3c-3b6a1da99831)
 
 ###    - Commands for Claiming
  - /lands
