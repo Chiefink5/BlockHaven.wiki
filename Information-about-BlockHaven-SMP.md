@@ -234,50 +234,89 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 Can be applied to armor/weapons and will increase the amount of enchants you can apply on that item by number specified in the orb command
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/60e9f51a-6711-42d0-9a07-cde4bb6fe9d1)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/8cb4125b-02c3-4aae-aaa1-17b945b55670)
+
 ### ➥ Slot Increaser
 
 Applying will increase number of slots available on item.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/bd52dec5-1233-4342-bb04-d005a0a8759d)
 
 ### ➥ Dust
 
 Increase book success rate, while decreasing failure. The higher success rate is, the higher chance of enchantment applying on item. Trade into the alchemest for higher success rates.
   - Mystery Dust = Useless
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/88862b66-0261-4582-82a1-d75847e76883)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/33f8b6fe-b5a4-49a4-af51-03845260c1ea)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/b9eeaaa7-bf4a-41b7-a279-ef2ac7462327)
+
 ### ➥ White Scroll
 
 Applying one of these to your item will protect it from being destroyed from a failed enchantment.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/50c17bcd-c2b8-45a5-b03b-fc809a98e4a8)
 
 ### ➥ Holy White Scroll
 
 Applying will protect your item from being lost upon death.
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/7ae4eefd-0db1-488f-bab1-7bd09c7928db)
+
 ### ➥ Black Scroll
 
 Applying this item will take away one random custom enchantment from item, and give a book of it with certain success & destroy rates.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/1558e002-8b15-45c3-a91e-8451f63562f2)
 
 ### ➥ Randomization Scroll
 
 Applying one of these to the given custom enchant book will randomize the success and destroy rates.
 
-### ➥ Mob Tracker
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/5274386a-9914-43f1-b78f-f5550a2bab09)
+
+### ➥ Transmog Scroll
+
+Organizes enchants by rarity and adds a number to count the amount of enchants on that item
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/2c9fa04e-cdc9-4171-8066-d6e933a358fa)
+
+### ➥ MK Tracker (Mob Kills)
 
 Track how many mobs have been killed with an item.
 
-### ➥ Stat Tracker
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/68cc91fc-03f0-432c-a817-199bc4df9881)
+
+### ➥ PK Tracker (Player Kills)
 
 Applyable on weapons, to track kills done with the item.
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/65ae4607-ec08-49a2-b761-14d82c11ff7f)
+
 ### ➥ Soul Tracker
 
-"Stack" souls on items as fuel, then use for enchantments.
+"Stack" souls on items as fuel, then use for enchantments. **Required to start tracking and using souls**
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/6582185b-cd5b-4966-a79e-4c0c98b3d606)
+
+### ➥ Soul Gem
+
+Applied onto an item to activate Soul Enchants
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/db46acb3-8e1c-4f6b-9a6d-651b8b4a4971)
 
 ### ➥ Block Tracker
 
 Apply a tracker on tools to track number of blocks mined using the item.
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/3db8eef2-7e90-42a7-922c-b5f630fcb753)
+
 ### ➥ Item Nametag
 
 Using one will let you rename items.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/19e038ba-aff6-4581-8206-a1a8ea4da9dd)
 
 ###   ⌬ Commands for Custom Enchants
 
