@@ -52,7 +52,7 @@ Gain more perks and cool features by completing tasks that get a litle harder an
 Every day things like mining, brewing potions, and more are based off of a level. The higher level you are in a skill will award you with extra items and boosts while performing the skill. Miners might see an extra block dropped every now and then, fishers might see some kind of special item left floating in the water, and so on. For now, theres a max level of 50 for each skill, but it is a lot harder to reach than it seems! With each level gained, the next level becomes even harder to get to, but the skill also becomes more rewarding!
 ###    ⌬ Commands for Skills
 》 /skills
-> Opens the Skills Menu, Click on your player head to view your Stats
+> Opens the Skills Menu, click on your player head to view your Stats
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/47d82592-0c2d-480e-b297-f0a817c3dcc5)
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/1f17b4f8-2f63-419b-bbb9-2851a12caa3a)
@@ -64,6 +64,16 @@ Every day things like mining, brewing potions, and more are based off of a level
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/4e79c739-5b74-4c28-963c-b9713726e32f)
 
 ## ✧ Jobs
+Alongside Skills, Jobs essentially do the same thing, except in terms of money instead of experience. For example, those who choose to be a Miner will get paid for mining a certain amount of blocks, so on and so forth. The max level per job is level 50, and just like Skills, the higher level you are, the more money you earn per action for the job. To start, each player is allowed to activate 2 jobs and work them both to earn money. Those who Rankup, or purchase a rank, gain access to more jobs at a time. 
+
+###    ⌬ Commands for Jobs
+》 /jobs
+> Opens the Jobs Menu, hover over your player head to view your Job levels
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/37913293-7f03-4aac-abbb-d31f7792c089)
+
+》 /job join {job name}
+> Join a job by command rather than the cool way at spawn
 
 ## ✧ Claiming Land
 Keeping your land safe is one of the essential actions to take in order to keep your land safe from those pesky griefers. Claiming land allows you to edit a bunch of aspects (flags) of your claim, such as if grass can grow, if fire will spread, if mobs can spawn, and so much more. By default, each land is assigned 5 roles, Master (you), Chancellor, Saint, Ally, Untrusted (non members)- these roles can be edited and more can even be added!
@@ -94,7 +104,7 @@ Setting an area of your land for sale requires an area to be created. Once you h
 》 /lands
 > Open the menu
 
- - /lands help [page]
+》 /lands help [page]
 > Display command usages of Lands
 
 》 /lands claim
