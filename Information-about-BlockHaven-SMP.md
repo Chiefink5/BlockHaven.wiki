@@ -82,8 +82,8 @@ Depositing money into your Lands Bank will allow you to rest assured that your l
   - Renting/Selling
 
 Setting an area of your land for sale requires an area to be created. Once you have your area you would like to sell, just put a sign inside it with the following format:
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/090a32e7-1829-4fbc-ab59-aeb6acd7c75c) | 
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/a1de2344-1442-4479-bb3c-3b6a1da99831)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/6695d152-a272-4d27-aa07-7c84ee732e52) | 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/b390eaea-782f-4abe-9c90-2d3101b99911)
 
 ###    - Commands for Claiming
  - /lands
