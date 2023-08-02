@@ -12,7 +12,7 @@ We are a very relaxed and chill Network that is focused around SMP. There are pl
 
 Learn about what we have to offer and how to use them!
 
-## - Voting
+## ✧ Voting
 Voting for our Network is a rewarding task. As of now, we have 5 voting sites to vote on! After sending your vote in on each website, youre rewarded with 1 Vote Key and 1 Vote Chip. Voting on all 5 websites gives you one of the higher crate keys, that are purchaseable from our store, at random!
 ###   - Commands for Voting
 - /vote 
@@ -32,7 +32,7 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c4da65f2-1747-4ee8-a489-c26b4df80c5e)
 
-## - Tiers *(Rankup)*
+## ✧ Tiers *(Rankup)*
 Gain more perks and cool features by completing tasks that get a litle harder and more tedious as you progress. Things like being online and active for a certain time, or voting a specified amount of times are just some of the requirements for you to be able to rank up. All the requirements for your next tier are able to be seen ingame by either a custom menu, or in chat. The chat description of your rankup requirements is a more indepth informational message, showing you how much of each requirement you have completed. The Custom Menu just tells you what is needed, but also allows you to see the percentage until the next rank, and you can rankup through that menu by clicking on the next tier up.
 ###   - Commands for Rankups
 - /ru
@@ -48,7 +48,7 @@ Gain more perks and cool features by completing tasks that get a litle harder an
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/e1c5281d-0f4b-41cd-84cf-0e1f7bacc058)
 
 
-## Skills Leveling System
+## ✧ Skills Leveling System
 Every day things like mining, brewing potions, and more are based off of a level. The higher level you are in a skill will award you with extra items and boosts while performing the skill. Miners might see an extra block dropped every now and then, fishers might see some kind of special item left floating in the water, and so on. For now, theres a max level of 50 for each skill, but it is a lot harder to reach than it seems! With each level gained, the next level becomes even harder to get to, but the skill also becomes more rewarding!
 ###    - Commands for Skills
 - /skills
@@ -63,27 +63,27 @@ Every day things like mining, brewing potions, and more are based off of a level
 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/4e79c739-5b74-4c28-963c-b9713726e32f)
 
-## - Jobs
+## ✧ Jobs
 
-## - Claiming Land
+## ✧ Claiming Land
 Keeping your land safe is one of the essential actions to take in order to keep your land safe from those pesky griefers. Claiming land allows you to edit a bunch of aspects (flags) of your claim, such as if grass can grow, if fire will spread, if mobs can spawn, and so much more. By default, each land is assigned 5 roles, Master (you), Chancellor, Saint, Ally, Untrusted (non members)- these roles can be edited and more can even be added!
-  - Areas
+### Areas
 
 Lands can be broken up into specific areas with different roles and flags. Doing so allows you to have one area where certian roles cant pick up items, another area where they can pick items up, and another area that they cant even get into! Areas are essential if you're wanting to create areas to sell or rent to other players, but still own the main land that area is on. 
-  - Taxes
+### Taxes
 
 Players that are trusted can be taxed for being apart of your land. Each role can be edited on how much they pay, but cannot excede $5,000. If you are apart of a land and cant pay your taxes, you will automatically be untrusted from their land, and will need another invitation to join is again.
-  - Upkeep
+### Upkeep
 
 Every other day, you will pay a certain amount of money to the Server to keep your land claimed. Depending on the amount of chunks in your land, will determine how much you will pay. So if you have 100 chunks, you will pay $10 per chunk, so you'll ideally be paying $1,000 every other day for your land.
-  - Bank
+### Bank
 
 Depositing money into your Lands Bank will allow you to rest assured that your land will be paid for and upkept without any questions. Keeping money inside the bank will also keep those reminders of needing money for your upkeep from showing up in chat.
-  - Renting/Selling
+### Renting/Selling
 
 Setting an area of your land for sale requires an area to be created. Once you have your area you would like to sell, just put a sign inside it with the following format:
 
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/6695d152-a272-4d27-aa07-7c84ee732e52) | 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/6695d152-a272-4d27-aa07-7c84ee732e52) ➛ 
 ![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/b390eaea-782f-4abe-9c90-2d3101b99911)
 
 ###    - Commands for Claiming
@@ -212,33 +212,33 @@ Setting an area of your land for sale requires an area to be created. Once you h
  - /lands confirmtp
 > Confirm unsafe destination
 
-## - Custom Enchants
+## ✧ Custom Enchants
 
-## - Spawners
+## ✧ Spawners
 
-## - Resource World
+## ✧ Resource World
 
-## - Player Vaults
+## ✧ Player Vaults
 
-## - HavenNets
+## ✧ HavenNets
 
-## - HavenReplanter
+## ✧ HavenReplanter
 
-## - Shop
+## ✧ Shop
 
-## - Auction House
+## ✧ Auction House
 
-## - Head Database
+## ✧ Head Database
 
-## - Haven Cosmetics
+## ✧ Haven Cosmetics
 
-## - Haven Mail
+## ✧ Haven Mail
 
-## - Jail
+## ✧ Jail
 
-## - 
+## ✧ 
 
-## - Misc. Commands
+## ✧ Misc. Commands
 
 ### Random Teleport
 Getting started and finding a place to settle in is as easy as running the simple command, /rtp. As an alternative, you can run the command /srtp to open a custom menu with options to select from the following options:
