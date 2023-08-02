@@ -228,25 +228,139 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 ## ✧ Custom Enchants
 
+###   ⌬ Info about Items
+
+###   ⌬ Commands for Custom Enchants
+
+》 /enchanter | /ce
+> Open the Custom Enchants menu
+
+》 /alchemist
+> Open the Alchemist menu, where you can exchange two of the same level, same enchant book for a higher success chance and/or higher level enchant
+
+》 /tinkerer
+> Open the Tinkerer menu, where you can exchange enchant books for mystery dust
+
 ## ✧ Spawners
+
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
 
 ## ✧ Resource World
 
+###   ⌬ Commands for
+
+》 /
+> 
+
 ## ✧ Player Vaults
+
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
 
 ## ✧ HavenNets
 
+###   ⌬ Commands for
+
+》 /
+> 
+
 ## ✧ HavenReplanter
+
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
 
 ## ✧ Shop
 
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
 ## ✧ Auction House
+
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
+
+》 /
+> 
 
 ## ✧ Head Database
 
+###   ⌬ Commands for
+
+》 /
+> 
+
+》 /
+> 
+
 ## ✧ Haven Cosmetics
 
+###   ⌬ Commands for
+
+》 /
+> 
+
 ## ✧ Haven Mail
+
+###   ⌬ Commands for
+
+》 /
+> 
 
 ## ✧ Jail
 
