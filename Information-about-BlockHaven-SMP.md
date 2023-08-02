@@ -243,10 +243,31 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 ## ✧ Spawners
 
-###   ⌬ Commands for
+### ➥ Breaking Spawners
+Breaking a spawner on BlockHaven requires your pickaxe to have Silk Touch 2 on it to successfully mine the spawner. On top of that, if the spawner is not already yours, meaning you’ve already broken it and placed it, there is a small, 20% chance the spawner will fail to mine. 
 
-》 /
-> 
+### ➥ Stacking Spawners
+*This is only accessible by Tier 2 and up*
+
+Increase the amount of spawners inside a single block space by Crouching and Right Clicking the spawner already placed down. Keep in mind that spawners MUST BE the same upgrades all the way in order to stack. Meaning if spawner A is all level 1 upgrades, and spawner B is all level 2, you must upgrade all of spawner A to level 2 before they can stack. 
+
+*There is a maximum of 32 spawners allowed in a single chunk, and a chunk in between the next set of 32 spawners.*
+
+### ➥ Upgrading Spawners 
+*This is only accessible by Tier 4 and up*
+
+Taking your Spawners to the next level is as easy as Right Clicking your spawner once it’s been placed. Doing so will open up an Upgrade Menu, where you can increase the Spawners Activation Radius, the Delay between Spawns, and the Amount of entities spawned at once!
+*Stacked spawners will multiply the upgrade cost by the amount stacked. (Spawner Amount) x (Upgrade Cost)*
+
+### ➥ Spawner Shop
+*This is only accessible by Tier 5*
+
+A shop separated into 3 categories, Hostile, Friendly, and Non-Stackable, allows you to purchase spawners whenever you’d like. 
+
+###   ⌬ Commands for Spawners
+
+》 /spawnershop
+> Open the Spawner Shop menu
 
 》 /
 > 
@@ -255,24 +276,29 @@ Setting an area of your land for sale requires an area to be created. Once you h
 > 
 
 ## ✧ Resource World
+Once the SMP world is rummaged through and the supply searches seem pointless, head over to the Resource World to have a chance to find what you’re looking for. The Resource World resets every 2 weeks so it gives players a chance to find everything that was once more common.
 
-###   ⌬ Commands for
+###   ⌬ Commands for Resource World
 
-》 /
-> 
+》 /resourceworld
+> Randomly teleport into the resource world
+
+》 /srtp
+> Open the RTP menu and select the resource world button
 
 ## ✧ Player Vaults
+A little extra storage on your player can be accessed using these Vaults. By default, everyone only have 1 row of storage per vault, more can be purchased through the Vault Shop for a maximum of 25 vaults.
+###   ⌬ Commands for Vaults
 
-###   ⌬ Commands for
+》 /pv #
+> Opens up the vault corresponding with the number entered
 
-》 /
-> 
+》 /vaultbuy
+> Open the Vault Shop
+*The Vault Shop will allow you to buy the same amount of Vaults and Slots as you already have. Vaults and Slots do NOT stack and add to your existing. If you have 3 vaults with 4 rows and want more, you must buy 4 vaults with 5 rows. Money will not be reimbursed for player error when buying the same amount or lower*
 
-》 /
-> 
-
-》 /
-> 
+》 /pv sign #
+> Set a sign to be a vault for easier access and more compact storage rooms
 
 ## ✧ HavenNets
 
