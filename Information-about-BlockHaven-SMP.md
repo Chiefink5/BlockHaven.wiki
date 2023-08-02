@@ -228,9 +228,56 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 ## ✧ Custom Enchants
 
-###   ⌬ Info about Items
+###   ⚠︎ Info about Items
 
-### ➥ Renting/Selling
+### ➥ Enchantment Orbs
+
+Can be applied to armor/weapons and will increase the amount of enchants you can apply on that item by number specified in the orb command
+
+### ➥ Slot Increaser
+
+Applying will increase number of slots available on item.
+
+### ➥ Dust
+
+Increase book success rate, while decreasing failure. The higher success rate is, the higher chance of enchantment applying on item. Trade into the alchemest for higher success rates.
+  - Mystery Dust = Useless
+
+### ➥ White Scroll
+
+Applying one of these to your item will protect it from being destroyed from a failed enchantment.
+
+### ➥ Holy White Scroll
+
+Applying will protect your item from being lost upon death.
+
+### ➥ Black Scroll
+
+Applying this item will take away one random custom enchantment from item, and give a book of it with certain success & destroy rates.
+
+### ➥ Randomization Scroll
+
+Applying one of these to the given custom enchant book will randomize the success and destroy rates.
+
+### ➥ Mob Tracker
+
+Track how many mobs have been killed with an item.
+
+### ➥ Stat Tracker
+
+Applyable on weapons, to track kills done with the item.
+
+### ➥ Soul Tracker
+
+"Stack" souls on items as fuel, then use for enchantments.
+
+### ➥ Block Tracker
+
+Apply a tracker on tools to track number of blocks mined using the item.
+
+### ➥ Item Nametag
+
+Using one will let you rename items.
 
 ###   ⌬ Commands for Custom Enchants
 
@@ -242,6 +289,9 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 》 /tinkerer
 > Open the Tinkerer menu, where you can exchange enchant books for mystery dust
+
+》 /withdrawsouls #
+> Takes a number of souls from an item
 
 ## ✧ Spawners
 
