@@ -230,6 +230,8 @@ Setting an area of your land for sale requires an area to be created. Once you h
 
 ###   ⌬ Info about Items
 
+### ➥ Renting/Selling
+
 ###   ⌬ Commands for Custom Enchants
 
 》 /enchanter | /ce
