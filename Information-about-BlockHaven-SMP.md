@@ -323,11 +323,17 @@ Using one will let you rename items.
 》 /enchanter | /ce
 > Open the Custom Enchants menu
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/005eb653-0bd1-46f6-92cd-6a3924517fe4)
+
 》 /alchemist
 > Open the Alchemist menu, where you can exchange two of the same level, same enchant book for a higher success chance and/or higher level enchant
 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/74ea32e4-5f96-4afb-a41b-dbff929a0f62)
+
 》 /tinkerer
 > Open the Tinkerer menu, where you can exchange enchant books for mystery dust
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/675e2c63-0d57-4c6b-b188-e020d1f959e2)
 
 》 /withdrawsouls #
 > Takes a number of souls from an item
