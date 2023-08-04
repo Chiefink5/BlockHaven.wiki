@@ -441,7 +441,7 @@ Everything you'll ever need is accessible through the Server Shop. You can find 
 
 ## ✧ Auction House
 Putting an item up for auction gives you the chance to make more money off another player than you would selling something to the server shop. Items listed in the Auction House will be available for 7 days to other players before it is pushed to your expired box where it will sit for 14 days before being discarded completely.  
-###   ⌬ Commands for
+###   ⌬ Commands for Auctions
 
 》 /ah | auctionhouse
 > Open the Auction House
@@ -471,7 +471,7 @@ Putting an item up for auction gives you the chance to make more money off anoth
 
 ## ✧ Head Database
 Decorating is now more immersive being able to add little heads around your build to give it that touch it needs. Heads range in prices from $2,500 to $3,000, and $5,000 for a players head.
-###   ⌬ Commands for
+###   ⌬ Commands for Head Database
 
 》 /headdatabase | hdb
 > Opens the main Heads Database menu
@@ -483,7 +483,7 @@ Decorating is now more immersive being able to add little heads around your buil
 
 ## ✧ Haven Cosmetics
 Showing your love for the server can result in your access to our amazing Cosmetics! These add fun extras to your character like particle wings, baloons, arrow effects and MORE! Cosmetic Coins are bought from our Store, and are used to purchase "Treasure Keys" in-game to open a cosmetic chest. You can either purchase single keys at a time by right clicking the Cosmetic Chest, or you can use the Treasure Keys NPC to purchase mass amounts at a time.
-###   ⌬ Commands for
+###   ⌬ Commands for Cosmetics
 
 》 /cosmetics
 > Opens the menu displaying every possible cosmetic you are able to obtain
@@ -497,7 +497,7 @@ Showing your love for the server can result in your access to our amazing Cosmet
 
 ## ✧ Haven Mail
 Sending players items has never been this fun. With a custom Mailbox model, you can Right Click the mailbox to open it up. Once its open you can see any items sent to you by other players. These items will usually be in a sealed package you must open in order to recieve. Contents of the gift will be displayed in the lore of the gift. Packages are able to be bought for $500-$2,000 using the Mail Shop 
-###   ⌬ Commands for
+###   ⌬ Commands for Mail
 
 》 /mailboxes
 > Claim your one FREE mailbox, choosing your own color
@@ -512,8 +512,7 @@ Sending players items has never been this fun. With a custom Mailbox model, you 
 > Sends the item in your main hand to the desired player
 
 ## ✧ Jail
-
-## ✧ 
+Doing wrong will have you doing time. We have a set of rules that are to be followed, regardless of the situation, who you think you are, or even if you feel it was justified. Rules are not meant to be broken, obviously, and if they are - action will be taken. BUT, we do not ban players for most offenses. That being said, there are some things that institute an automatic permanent ban from the Network. We believe those are widly known and pretty easy to use *common sense* to figure out. To read more about what is and isn't allowed, just run the command /rules.
 
 ## ✧ Misc. Commands
 
