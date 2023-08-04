@@ -366,11 +366,7 @@ A shop separated into 3 categories, Hostile, Friendly, and Non-Stackable, allows
 》 /spawnershop
 > Open the Spawner Shop menu
 
-》 /
-> 
-
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/811d896f-305f-445d-9635-2afc4a6fed54)
 
 ## ✧ Resource World
 Once the SMP world is rummaged through and the supply searches seem pointless, head over to the Resource World to have a chance to find what you’re looking for. The Resource World resets every 2 weeks so it gives players a chance to find everything that was once more common.
@@ -397,93 +393,123 @@ A little extra storage on your player can be accessed using these Vaults. By def
 》 /pv sign #
 > Set a sign to be a vault for easier access and more compact storage rooms
 
+## ✧ Stacked Mobs
+To reduce lag and optimize use of grinders, mobs within a 5 block radius of another will merge into one mob, with a number above their head indicating how many mobs are in that stack. Stacks reach a maximum of 1500 mobs in a single stack, and are killed one by one with a chance to kill up to 5 using the `Sweeping Edge 3` enchantment. Breeding stacked mobs is as easy as can be, just make sure you're holding enough breeding foods and the stack will breed as many as possible.
+
 ## ✧ HavenNets
-
-###   ⌬ Commands for
-
-》 /
-> 
+The ability to catch a mob inside the Net and transport them somewhere completely different can be done with a Haven Net. Using one of the nets, Single Use or Reusable, entities can be scooped up by Right Clicking the mob with the Net. To release the mob, just Right Click the ground with the Net and it will reappear! Unfortunetly, stacked mobs *__will break the Net__*.
 
 ## ✧ HavenReplanter
+Purchasing the ability to enable the Haven Replanter system allows you, well, replant things easier. There are two categories in which you can purchase access to (in-game)
+
+### ➥ Sapling Replanter
+> Gives you the ability to throw a sapling down, and have it be planted automatically.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/7c6386b3-c0bd-4b41-bee3-e41e39dd64f0)
+
+### ➥ Crops Replanter
+> Gvies you the ability to replant fully grown crops so long as you have the crops seed in your hotbar.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/10472171-d2c6-4b84-8072-dba0b32c8dc0)
 
 ###   ⌬ Commands for
 
-》 /
-> 
+》 /havenreplanter
+> Opens the menu to purchase Replanter Access
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/a5970ee6-dd1c-4b81-b2c6-d926ddbe684c)
+
+》 /replanter
+> Toggles the replanter on and off
+
+*Known bug: When using the replanter, it seems to break the income earned from farming in the Jobs area.*
 
 ## ✧ Shop
+Everything you'll ever need is accessible through the Server Shop. You can find things ranging from diamonds, to name tags to help you with whatever you may be doing. Although there are some items that you can't buy or sell, this opens an oppurtunity to monetize these items to your own liking, being as they may not be as easily obtained.
+###   ⌬ Commands for Shop
 
-###   ⌬ Commands for
+》 /shop
+> Opens the main Shop
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/b4ebfb3b-e544-46ef-8797-5ced5158dbaf)
 
-》 /
-> 
+》 /sell
+> Sell the item in your hand to the shop
 
-》 /
-> 
-
-》 /
-> 
+》 /sell all
+> Sell every possible item in your inventory
 
 ## ✧ Auction House
-
+Putting an item up for auction gives you the chance to make more money off another player than you would selling something to the server shop. Items listed in the Auction House will be available for 7 days to other players before it is pushed to your expired box where it will sit for 14 days before being discarded completely.  
 ###   ⌬ Commands for
 
-》 /
-> 
+》 /ah | auctionhouse
+> Open the Auction House
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/db1d1d0d-b55d-49e8-911b-de824c2e8976)
 
-》 /
-> 
+》 /ah expired
+> Open the expired items menu
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/e77cb564-c578-4444-9246-cd1a6a1d7ea2)
 
-》 /
-> 
+》 /ah selling
+> Open the menu showing your listings on the Auction House
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/f6c37ed4-da1f-4512-ac59-12aa5215d749)
 
-》 /
-> 
+》 /ah sold
+> View the items you've sold over the past year
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/0ca52280-b1ad-4c73-ac25-1c789a851157)
 
-》 /
-> 
+》 /ah sell #
+> List the item in your main hand for the price you enter
+
+》 /ah return
+> Returns any items that are able to be retrieved
 
 ## ✧ Head Database
-
+Decorating is now more immersive being able to add little heads around your build to give it that touch it needs. Heads range in prices from $2,500 to $3,000, and $5,000 for a players head.
 ###   ⌬ Commands for
 
-》 /
-> 
+》 /headdatabase | hdb
+> Opens the main Heads Database menu
 
-》 /
-> 
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/0b65dfbf-375e-4932-99a9-696ee209609f)
+
+》 /hdb search (input)
+> Searchs for a head relevant to your request
 
 ## ✧ Haven Cosmetics
-
+Showing your love for the server can result in your access to our amazing Cosmetics! These add fun extras to your character like particle wings, baloons, arrow effects and MORE! Cosmetic Coins are bought from our Store, and are used to purchase "Treasure Keys" in-game to open a cosmetic chest. You can either purchase single keys at a time by right clicking the Cosmetic Chest, or you can use the Treasure Keys NPC to purchase mass amounts at a time.
 ###   ⌬ Commands for
 
-》 /
-> 
+》 /cosmetics
+> Opens the menu displaying every possible cosmetic you are able to obtain
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/932cd58b-98c4-4e25-b26b-c4fd527db8e5)
+
+》 /treasure
+> Open the menu to purchase keys in bulk rather than one at a time
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/47022201-2c5c-4b2b-9971-c44315f99ca2)
 
 ## ✧ Haven Mail
-
+Sending players items has never been this fun. With a custom Mailbox model, you can Right Click the mailbox to open it up. Once its open you can see any items sent to you by other players. These items will usually be in a sealed package you must open in order to recieve. Contents of the gift will be displayed in the lore of the gift. Packages are able to be bought for $500-$2,000 using the Mail Shop 
 ###   ⌬ Commands for
 
-》 /
-> 
+》 /mailboxes
+> Claim your one FREE mailbox, choosing your own color
+
+》 /mymailbox
+> View more information about what is used in the mail
+
+》 /mailshop
+> Open the shop to purchase packages to seal and send.
+
+》 /sendto (Player)
+> Sends the item in your main hand to the desired player
 
 ## ✧ Jail
 
