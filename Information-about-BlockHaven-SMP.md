@@ -469,6 +469,33 @@ Putting an item up for auction gives you the chance to make more money off anoth
 》 /ah return
 > Returns any items that are able to be retrieved
 
+## ✧ Chest Shops
+Selling your items that arent obtainable from the shop is done with a Chest. All you need to do is Left Click a chest with the item you wish to sell and then follow what the chat tells you to do. The signs on the chest will indicate if that shop is In Stock or still buying, if hey are, the text will read green, if not, it will read red. There are 4 possible Shops to create:
+
+### ➥ Selling
+
+Allows you to sell an item
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/7cffff58-3032-4e5b-be82-80450d3feb0b)
+
+### ➥ Buying
+
+Allows you to buy items from others
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/38e6b454-e6fb-4a26-8f88-2c5cc904859a)
+
+### ➥ Bartering
+
+Allows you to trade an item for another item
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/436f4c81-543a-4043-b932-e1efc0598644)
+
+### ➥ Combo (Buy/Sell)
+
+Allows you to buy and sell and item at the same time. Right Click the left side of the sign to sell, and the right side to buy. 
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/610827e5-a0b9-4f7a-9e05-cc75a4f855bd)
+
 ## ✧ Head Database
 Decorating is now more immersive being able to add little heads around your build to give it that touch it needs. Heads range in prices from $2,500 to $3,000, and $5,000 for a players head.
 ###   ⌬ Commands for Head Database
