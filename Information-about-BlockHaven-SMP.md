@@ -469,6 +469,10 @@ Putting an item up for auction gives you the chance to make more money off anoth
 》 /ah return
 > Returns any items that are able to be retrieved
 
+## ✧ Linkable Chests / Filterable Hoppers
+
+### ➥ Selling
+
 ## ✧ Chest Shops
 Selling your items that arent obtainable from the shop is done with a Chest. All you need to do is Left Click a chest with the item you wish to sell and then follow what the chat tells you to do. The signs on the chest will indicate if that shop is In Stock or still buying, if hey are, the text will read green, if not, it will read red. There are 4 possible Shops to create:
 
