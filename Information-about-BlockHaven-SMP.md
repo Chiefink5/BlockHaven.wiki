@@ -545,6 +545,49 @@ Sending players items has never been this fun. With a custom Mailbox model, you 
 ## ✧ Jail
 Doing wrong will have you doing time. We have a set of rules that are to be followed, regardless of the situation, who you think you are, or even if you feel it was justified. Rules are not meant to be broken, obviously, and if they are - action will be taken. BUT, we do not ban players for most offenses. That being said, there are some things that institute an automatic permanent ban from the Network. We believe those are widly known and pretty easy to use *common sense* to figure out. To read more about what is and isn't allowed, just run the command /rules.
 
+## ✧ Linking Chests / Filterable Hoppers
+Say goodbye to the intricate hopper systems that lead to a specific chest! Now you can link chests to one another, or a few others, to have those items filter into the specifed chest, while still being able to access the items from any chest with the same link. Linking a chest only requires you to place a chest and run a command to link them. More than one chest can link to another, meaning some very intricate sorting systems can now be made.
+
+### ➥ Linking Chests
+Linking a chest only requires you to place a chest and run a command to link them. More than one chest can link to another, meaning some very intricate sorting systems can now be made.
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/995bb8b7-5307-4240-8663-9a808ca86977)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/51b335e5-64d8-4052-84ab-cb569cbe355f)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/edc0e611-6888-4a23-a8c2-8646ad8a1231)
+
+### ➥ Filtering Hoppers
+Changing what a hopper will, and wont accept, is easier than ever! Just place an item frame on the hopper to activate the filter system. The chat will tell you what the items is sorting once you make a change to the shift of the item, but heres the layout:
+
+**Normally placed items in frames (no rotation)**
+> Only allows framed item into that hopper
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/48047bdc-1adb-4c69-a46e-e31fd23d652f)
+
+**2 rotations of the item**
+> Prevents framed item from entering that hopper
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/7d945c41-2525-4e41-9413-ac86d858e8f4)
+
+**4 rotations of the item**
+> Allows all the same TYPE of item into that hopper (all ores, all foods, etc)
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/b094a616-e115-4705-975b-ab10750d990a)
+
+**6 rotations of the item**
+> Prevents all the same TYPE of item into that hopper (all ores, all foods, etc)
+
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/bddfcc37-35e0-4ab4-9242-bc7fde56a622)
+###   ⌬ Commands for Linking Chests
+
+》 /chestlink add (name) *[can be any name you want, "pants", "foods", "soft memories" anything lol]*
+> Links a chest to specifed name
+
+》 /chestlink remove (name)
+> Removes specifed chest link
+
+》 /chestlink rename (name) (new name)
+> Rename a chest link
+
 ## ✧ Misc. Commands
 
 ### Random Teleport
