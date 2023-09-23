@@ -18,7 +18,7 @@ Voting for our Network is a rewarding task. As of now, we have 5 voting sites to
 》 /vote 
 > Opens up the Vote Menu
 
-![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/c1405a94-7a0b-45fe-91a1-dc9b571a9259)
+![image](https://github.com/Chiefink5/BlockHaven/assets/117122333/031bd6ed-53aa-4b80-b543-f0087676bc28)
 
 
 》 /voteshop 
